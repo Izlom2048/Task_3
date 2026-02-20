@@ -1,0 +1,10 @@
+URL_ORDER_PAGE = 'https://stellarburgers.education-services.ru/'
+URL_ORDER_FEED_PAGE = 'https://stellarburgers.education-services.ru/feed'
+URL_LOGIN_PAGE = 'https://stellarburgers.education-services.ru/login'
+URL_RESET_PASSWORD_PAGE = 'https://stellarburgers.education-services.ru/forgot-password'
+URL_REGISTER_PAGE = 'https://stellarburgers.education-services.ru/register'
+URL_PROFILE_PAGE = 'https://stellarburgers.education-services.ru/account/profile'
+
+URL_API_REGISTER = 'https://stellarburgers.education-services.ru/api/auth/register'
+URL_API_AUTH_USER = 'https://stellarburgers.education-services.ru/api/auth/user'
+URL_API_ORDERS = 'https://stellarburgers.education-services.ru/api/orders'
